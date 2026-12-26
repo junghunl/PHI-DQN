@@ -1,0 +1,50 @@
+--- pilot/icr_round_robin.py:71-132
++++ matched/agent.py (class)
+@@ -16,9 +16,14 @@
+         if self.model is None or random.random()<eps: return random.randrange(self.n_actions)
+         x=self.features(np.repeat(np.asarray(s,dtype=np.float32)[None,:],self.n_actions,axis=0),
+                         np.arange(self.n_actions))
+-        return int(np.argmax(self.model.predict(x)))
++        q = finite(self.model.predict(x), 'policy Q')
++        self.q_min = min(self.q_min, float(q.min()))
++        self.q_max = max(self.q_max, float(q.max()))
++        return int(np.argmax(q))
+     def update(self, trajectory, episode_shaped_return):
+         # Compare to returns of accepted episodes *currently* in context.
++        if len(self.s) >= self.args.budget:
++            return False
+         if self.hist and not (episode_shaped_return > np.quantile(list(self.hist.values()), .95)):
+             return False
+         if not trajectory: return False
+@@ -31,17 +36,12 @@
+         eid=self.ep_id; self.ep_id+=1
+         self.eids=np.r_[self.eids,np.full(len(trajectory),eid,np.int64)]
+         self.hist[eid]=float(episode_shaped_return)
+-        if len(self.s)>self.args.budget:
+-            ids=nd_keep_indices(self.features(self.s,self.a),len(self.s)-self.args.budget)
+-            for attr in ['s','a','r','s2','terminal','eids']:
+-                setattr(self,attr,getattr(self,attr)[ids])
+-            active=set(self.eids.tolist())
+-            self.hist={k:v for k,v in self.hist.items() if k in active}
+         self.fqi()
+         return True
+     def make_model(self,cached):
+         from tabpfn import TabPFNRegressor
+         return TabPFNRegressor(device=self.args.device, n_estimators=self.args.ensemble,
++               model_path=str(self.args.checkpoint.resolve()), n_jobs=1,
+                random_state=0,fit_mode='fit_with_cache' if cached else 'fit_preprocessors',
+                ignore_pretraining_limits=True)
+     def fqi(self):
+@@ -53,8 +53,11 @@
+         model=self.make_model(self.args.iterations==0)
+         model.fit(x,rewards); self.fit_count+=1
+         for i in range(self.args.iterations):
+-            pred=np.asarray(model.predict(nx)).reshape(self.n_actions,-1).max(axis=0)
++            pred=finite(model.predict(nx), 'FQI Q').reshape(self.n_actions,-1).max(axis=0)
+             y=rewards + .99*(1-self.terminal)*pred
++            finite(y, 'FQI target')
++            self.target_min = float(y.min())
++            self.target_max = float(y.max())
+             old=model
+             model=self.make_model(i==self.args.iterations-1)
+             model.fit(x,y); self.fit_count+=1

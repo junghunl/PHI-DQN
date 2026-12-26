@@ -1,0 +1,461 @@
+env_id,environment,method_id,method,seed,budget_steps,auc,last20_mean_return,final_return,target_return,steps_to_target,wall_hours
+icr_cartpole,CartPole-v1 (ICR-RL shaped reward),best,"PHI-DQN (warm start, margin, clip)",0,50000,484.918,500.0,500.0,475.0,4500,1.345
+icr_cartpole,CartPole-v1 (ICR-RL shaped reward),best,"PHI-DQN (warm start, margin, clip)",1,50000,482.075,500.0,500.0,475.0,3500,1.717
+icr_cartpole,CartPole-v1 (ICR-RL shaped reward),best,"PHI-DQN (warm start, margin, clip)",2,50000,482.316,500.0,500.0,475.0,4500,1.917
+icr_cartpole,CartPole-v1 (ICR-RL shaped reward),best,"PHI-DQN (warm start, margin, clip)",3,50000,482.538,500.0,500.0,475.0,5500,1.354
+icr_cartpole,CartPole-v1 (ICR-RL shaped reward),best,"PHI-DQN (warm start, margin, clip)",4,50000,486.214,500.0,500.0,475.0,4000,1.345
+icr_cartpole,CartPole-v1 (ICR-RL shaped reward),best,"PHI-DQN (warm start, margin, clip)",5,50000,478.134,494.1,500.0,475.0,5000,1.348
+icr_cartpole,CartPole-v1 (ICR-RL shaped reward),best,"PHI-DQN (warm start, margin, clip)",6,50000,485.665,500.0,500.0,475.0,4500,1.332
+icr_cartpole,CartPole-v1 (ICR-RL shaped reward),best,"PHI-DQN (warm start, margin, clip)",7,50000,480.247,500.0,500.0,475.0,4500,1.338
+icr_cartpole,CartPole-v1 (ICR-RL shaped reward),best,"PHI-DQN (warm start, margin, clip)",8,50000,479.554,496.355,500.0,475.0,4000,1.337
+icr_cartpole,CartPole-v1 (ICR-RL shaped reward),best,"PHI-DQN (warm start, margin, clip)",9,50000,479.912,500.0,500.0,475.0,5500,1.339
+icr_cartpole,CartPole-v1 (ICR-RL shaped reward),dqn,DQN,0,50000,385.454,500.0,500.0,475.0,28000,0.14
+icr_cartpole,CartPole-v1 (ICR-RL shaped reward),dqn,DQN,1,50000,356.939,499.96,500.0,475.0,22500,0.145
+icr_cartpole,CartPole-v1 (ICR-RL shaped reward),dqn,DQN,2,50000,376.356,500.0,500.0,475.0,1000,0.329
+icr_cartpole,CartPole-v1 (ICR-RL shaped reward),dqn,DQN,3,50000,391.252,498.78,500.0,475.0,27500,0.146
+icr_cartpole,CartPole-v1 (ICR-RL shaped reward),dqn,DQN,4,50000,367.316,500.0,500.0,475.0,29500,0.143
+icr_cartpole,CartPole-v1 (ICR-RL shaped reward),dqn,DQN,5,50000,380.663,490.16,500.0,475.0,25000,0.146
+icr_cartpole,CartPole-v1 (ICR-RL shaped reward),dqn,DQN,6,50000,361.75,475.495,500.0,475.0,26000,0.144
+icr_cartpole,CartPole-v1 (ICR-RL shaped reward),dqn,DQN,7,50000,385.264,461.06,500.0,475.0,17000,0.148
+icr_cartpole,CartPole-v1 (ICR-RL shaped reward),dqn,DQN,8,50000,392.077,500.0,500.0,475.0,26000,0.146
+icr_cartpole,CartPole-v1 (ICR-RL shaped reward),dqn,DQN,9,50000,417.468,500.0,500.0,475.0,22500,0.147
+icr_cartpole,CartPole-v1 (ICR-RL shaped reward),margin_noclip,"margin, no clip",0,50000,485.942,500.0,500.0,475.0,4500,1.337
+icr_cartpole,CartPole-v1 (ICR-RL shaped reward),margin_noclip,"margin, no clip",1,50000,479.084,500.0,500.0,475.0,4500,1.726
+icr_cartpole,CartPole-v1 (ICR-RL shaped reward),margin_noclip,"margin, no clip",2,50000,478.932,500.0,500.0,475.0,5000,1.845
+icr_cartpole,CartPole-v1 (ICR-RL shaped reward),margin_noclip,"margin, no clip",3,50000,480.364,489.7,500.0,475.0,5500,1.353
+icr_cartpole,CartPole-v1 (ICR-RL shaped reward),margin_noclip,"margin, no clip",4,50000,481.529,491.465,500.0,475.0,4500,1.354
+icr_cartpole,CartPole-v1 (ICR-RL shaped reward),margin_noclip,"margin, no clip",5,50000,479.525,499.405,500.0,475.0,5000,1.36
+icr_cartpole,CartPole-v1 (ICR-RL shaped reward),margin_noclip,"margin, no clip",6,50000,485.364,498.8,500.0,475.0,4000,1.335
+icr_cartpole,CartPole-v1 (ICR-RL shaped reward),margin_noclip,"margin, no clip",7,50000,446.847,500.0,500.0,475.0,5000,1.276
+icr_cartpole,CartPole-v1 (ICR-RL shaped reward),margin_noclip,"margin, no clip",8,50000,470.651,440.515,172.0,475.0,4000,1.336
+icr_cartpole,CartPole-v1 (ICR-RL shaped reward),margin_noclip,"margin, no clip",9,50000,463.16,409.245,500.0,475.0,5500,1.321
+icr_cartpole,CartPole-v1 (ICR-RL shaped reward),mse_clip,"MSE, clip",0,50000,380.952,466.76,472.9,475.0,8500,1.333
+icr_cartpole,CartPole-v1 (ICR-RL shaped reward),mse_clip,"MSE, clip",1,50000,435.038,464.99,500.0,475.0,8500,1.526
+icr_cartpole,CartPole-v1 (ICR-RL shaped reward),mse_clip,"MSE, clip",2,50000,330.53,349.25,454.8,475.0,20000,1.826
+icr_cartpole,CartPole-v1 (ICR-RL shaped reward),mse_clip,"MSE, clip",3,50000,418.432,468.09,500.0,475.0,10500,1.326
+icr_cartpole,CartPole-v1 (ICR-RL shaped reward),mse_clip,"MSE, clip",4,50000,346.055,457.83,413.8,475.0,19000,1.343
+icr_cartpole,CartPole-v1 (ICR-RL shaped reward),mse_clip,"MSE, clip",5,50000,392.265,449.19,500.0,475.0,14000,1.315
+icr_cartpole,CartPole-v1 (ICR-RL shaped reward),mse_clip,"MSE, clip",6,50000,332.643,421.86,232.3,475.0,10500,1.321
+icr_cartpole,CartPole-v1 (ICR-RL shaped reward),mse_clip,"MSE, clip",7,50000,332.355,451.4,500.0,475.0,20000,1.304
+icr_cartpole,CartPole-v1 (ICR-RL shaped reward),mse_clip,"MSE, clip",8,50000,380.5,403.37,500.0,475.0,12500,1.332
+icr_cartpole,CartPole-v1 (ICR-RL shaped reward),mse_clip,"MSE, clip",9,50000,386.047,452.345,500.0,475.0,20000,1.339
+icr_cartpole,CartPole-v1 (ICR-RL shaped reward),mse_noclip,"MSE, no clip",0,50000,359.695,433.125,500.0,475.0,24000,1.341
+icr_cartpole,CartPole-v1 (ICR-RL shaped reward),mse_noclip,"MSE, no clip",1,50000,435.101,488.005,500.0,475.0,8500,1.6
+icr_cartpole,CartPole-v1 (ICR-RL shaped reward),mse_noclip,"MSE, no clip",2,50000,326.638,351.6,251.4,475.0,19500,1.79
+icr_cartpole,CartPole-v1 (ICR-RL shaped reward),mse_noclip,"MSE, no clip",3,50000,390.094,463.23,485.5,475.0,15500,1.318
+icr_cartpole,CartPole-v1 (ICR-RL shaped reward),mse_noclip,"MSE, no clip",4,50000,317.317,365.76,182.3,475.0,22500,1.335
+icr_cartpole,CartPole-v1 (ICR-RL shaped reward),mse_noclip,"MSE, no clip",5,50000,384.656,409.96,500.0,475.0,19000,1.317
+icr_cartpole,CartPole-v1 (ICR-RL shaped reward),mse_noclip,"MSE, no clip",6,50000,349.619,399.975,500.0,475.0,17000,1.317
+icr_cartpole,CartPole-v1 (ICR-RL shaped reward),mse_noclip,"MSE, no clip",7,50000,347.237,472.51,416.2,475.0,25500,1.311
+icr_cartpole,CartPole-v1 (ICR-RL shaped reward),mse_noclip,"MSE, no clip",8,50000,419.184,445.045,195.7,475.0,8000,1.319
+icr_cartpole,CartPole-v1 (ICR-RL shaped reward),mse_noclip,"MSE, no clip",9,50000,358.393,331.8,258.4,475.0,15000,1.299
+icr_cartpole,CartPole-v1 (ICR-RL shaped reward),icr_rl,ICR-RL,0,50000,494.368,500.0,500.0,475.0,3500,2.125
+icr_cartpole,CartPole-v1 (ICR-RL shaped reward),icr_rl,ICR-RL,1,50000,499.714,500.0,500.0,475.0,1000,2.125
+icr_cartpole,CartPole-v1 (ICR-RL shaped reward),icr_rl,ICR-RL,2,50000,427.205,423.7,423.7,475.0,500,2.256
+icr_cartpole,CartPole-v1 (ICR-RL shaped reward),icr_rl,ICR-RL,3,50000,497.536,500.0,500.0,475.0,2000,2.217
+icr_cartpole,CartPole-v1 (ICR-RL shaped reward),icr_rl,ICR-RL,4,50000,500.0,500.0,500.0,475.0,500,2.207
+icr_cartpole,CartPole-v1 (ICR-RL shaped reward),icr_rl,ICR-RL,5,50000,499.744,500.0,500.0,475.0,1000,2.128
+icr_cartpole,CartPole-v1 (ICR-RL shaped reward),icr_rl,ICR-RL,6,50000,499.426,500.0,500.0,475.0,1000,2.218
+icr_cartpole,CartPole-v1 (ICR-RL shaped reward),icr_rl,ICR-RL,7,50000,498.827,500.0,500.0,475.0,1000,2.15
+icr_cartpole,CartPole-v1 (ICR-RL shaped reward),icr_rl,ICR-RL,8,50000,9.2,9.2,9.2,475.0,,2.428
+icr_cartpole,CartPole-v1 (ICR-RL shaped reward),icr_rl,ICR-RL,9,50000,497.187,500.0,500.0,475.0,500,2.236
+icr_cartpole,CartPole-v1 (ICR-RL shaped reward),ppo,PPO,0,50000,429.887,500.0,500.0,475.0,23000,0.011
+icr_cartpole,CartPole-v1 (ICR-RL shaped reward),ppo,PPO,1,50000,405.121,500.0,500.0,475.0,25000,0.011
+icr_cartpole,CartPole-v1 (ICR-RL shaped reward),ppo,PPO,2,50000,416.214,500.0,500.0,475.0,20500,0.011
+icr_cartpole,CartPole-v1 (ICR-RL shaped reward),ppo,PPO,3,50000,422.407,500.0,500.0,475.0,4500,0.011
+icr_cartpole,CartPole-v1 (ICR-RL shaped reward),ppo,PPO,4,50000,420.743,499.9,500.0,475.0,23000,0.011
+icr_cartpole,CartPole-v1 (ICR-RL shaped reward),ppo,PPO,5,50000,420.498,500.0,500.0,475.0,18500,0.011
+icr_cartpole,CartPole-v1 (ICR-RL shaped reward),ppo,PPO,6,50000,408.47,500.0,500.0,475.0,25000,0.011
+icr_cartpole,CartPole-v1 (ICR-RL shaped reward),ppo,PPO,7,50000,422.457,500.0,500.0,475.0,18500,0.011
+icr_cartpole,CartPole-v1 (ICR-RL shaped reward),ppo,PPO,8,50000,415.147,491.64,500.0,475.0,23000,0.011
+icr_cartpole,CartPole-v1 (ICR-RL shaped reward),ppo,PPO,9,50000,383.75,497.54,494.8,475.0,27000,0.011
+icr_cartpole,CartPole-v1 (ICR-RL shaped reward),trpo,TRPO,0,50000,355.923,332.585,210.9,475.0,1500,0.009
+icr_cartpole,CartPole-v1 (ICR-RL shaped reward),trpo,TRPO,1,50000,312.522,210.64,488.0,475.0,1500,0.008
+icr_cartpole,CartPole-v1 (ICR-RL shaped reward),trpo,TRPO,2,50000,375.469,497.83,500.0,475.0,1000,0.009
+icr_cartpole,CartPole-v1 (ICR-RL shaped reward),trpo,TRPO,3,50000,357.951,484.83,500.0,475.0,4000,0.009
+icr_cartpole,CartPole-v1 (ICR-RL shaped reward),trpo,TRPO,4,50000,360.146,420.745,478.9,475.0,3000,0.009
+icr_cartpole,CartPole-v1 (ICR-RL shaped reward),trpo,TRPO,5,50000,294.548,452.71,500.0,475.0,16500,0.008
+icr_cartpole,CartPole-v1 (ICR-RL shaped reward),trpo,TRPO,6,50000,403.917,482.465,500.0,475.0,12000,0.009
+icr_cartpole,CartPole-v1 (ICR-RL shaped reward),trpo,TRPO,7,50000,202.094,139.92,182.3,475.0,5000,0.007
+icr_cartpole,CartPole-v1 (ICR-RL shaped reward),trpo,TRPO,8,50000,238.126,153.27,134.9,475.0,4500,0.008
+icr_cartpole,CartPole-v1 (ICR-RL shaped reward),trpo,TRPO,9,50000,328.651,254.59,500.0,475.0,7500,0.008
+icr_mountaincar,MountainCar-v0 (ICR-RL shaped reward),best,"PHI-DQN (warm start, margin, clip)",0,50000,-121.945,-113.825,-105.3,-110.0,7500,0.765
+icr_mountaincar,MountainCar-v0 (ICR-RL shaped reward),best,"PHI-DQN (warm start, margin, clip)",1,50000,-120.019,-108.695,-106.6,-110.0,9000,0.756
+icr_mountaincar,MountainCar-v0 (ICR-RL shaped reward),best,"PHI-DQN (warm start, margin, clip)",2,50000,-116.406,-107.445,-107.1,-110.0,8000,0.904
+icr_mountaincar,MountainCar-v0 (ICR-RL shaped reward),best,"PHI-DQN (warm start, margin, clip)",3,50000,-120.105,-114.035,-110.4,-110.0,10000,0.759
+icr_mountaincar,MountainCar-v0 (ICR-RL shaped reward),best,"PHI-DQN (warm start, margin, clip)",4,50000,-117.226,-105.155,-104.9,-110.0,10500,0.712
+icr_mountaincar,MountainCar-v0 (ICR-RL shaped reward),best,"PHI-DQN (warm start, margin, clip)",5,50000,-120.334,-108.81,-107.0,-110.0,10000,0.76
+icr_mountaincar,MountainCar-v0 (ICR-RL shaped reward),best,"PHI-DQN (warm start, margin, clip)",6,50000,-123.658,-118.03,-121.6,-110.0,8000,0.778
+icr_mountaincar,MountainCar-v0 (ICR-RL shaped reward),best,"PHI-DQN (warm start, margin, clip)",7,50000,-120.687,-111.245,-118.3,-110.0,13500,0.721
+icr_mountaincar,MountainCar-v0 (ICR-RL shaped reward),best,"PHI-DQN (warm start, margin, clip)",8,50000,-120.963,-119.035,-117.3,-110.0,9500,0.761
+icr_mountaincar,MountainCar-v0 (ICR-RL shaped reward),best,"PHI-DQN (warm start, margin, clip)",9,50000,-123.454,-127.925,-112.1,-110.0,4000,0.784
+icr_mountaincar,MountainCar-v0 (ICR-RL shaped reward),dqn,DQN,0,50000,-182.975,-143.07,-117.5,-110.0,,0.12
+icr_mountaincar,MountainCar-v0 (ICR-RL shaped reward),dqn,DQN,1,50000,-170.816,-144.645,-141.5,-110.0,,0.127
+icr_mountaincar,MountainCar-v0 (ICR-RL shaped reward),dqn,DQN,2,50000,-178.83,-145.92,-148.4,-110.0,,0.268
+icr_mountaincar,MountainCar-v0 (ICR-RL shaped reward),dqn,DQN,3,50000,-172.378,-135.825,-129.1,-110.0,,0.127
+icr_mountaincar,MountainCar-v0 (ICR-RL shaped reward),dqn,DQN,4,50000,-172.926,-140.49,-139.6,-110.0,,0.123
+icr_mountaincar,MountainCar-v0 (ICR-RL shaped reward),dqn,DQN,5,50000,-172.397,-143.115,-145.4,-110.0,,0.129
+icr_mountaincar,MountainCar-v0 (ICR-RL shaped reward),dqn,DQN,6,50000,-155.034,-133.49,-127.1,-110.0,,0.123
+icr_mountaincar,MountainCar-v0 (ICR-RL shaped reward),dqn,DQN,7,50000,-173.164,-135.445,-124.6,-110.0,,0.125
+icr_mountaincar,MountainCar-v0 (ICR-RL shaped reward),dqn,DQN,8,50000,-166.56,-124.81,-126.4,-110.0,,0.127
+icr_mountaincar,MountainCar-v0 (ICR-RL shaped reward),dqn,DQN,9,50000,-180.888,-154.455,-146.1,-110.0,,0.127
+icr_mountaincar,MountainCar-v0 (ICR-RL shaped reward),margin_noclip,"margin, no clip",0,50000,-121.945,-113.825,-105.3,-110.0,7500,0.752
+icr_mountaincar,MountainCar-v0 (ICR-RL shaped reward),margin_noclip,"margin, no clip",1,50000,-161.081,-138.67,-131.5,-110.0,9000,0.991
+icr_mountaincar,MountainCar-v0 (ICR-RL shaped reward),margin_noclip,"margin, no clip",2,50000,-116.406,-107.445,-107.1,-110.0,8000,0.938
+icr_mountaincar,MountainCar-v0 (ICR-RL shaped reward),margin_noclip,"margin, no clip",3,50000,-172.011,-199.885,-200.0,-110.0,11500,0.824
+icr_mountaincar,MountainCar-v0 (ICR-RL shaped reward),margin_noclip,"margin, no clip",4,50000,-169.06,-146.21,-200.0,-110.0,34000,0.817
+icr_mountaincar,MountainCar-v0 (ICR-RL shaped reward),margin_noclip,"margin, no clip",5,50000,-120.334,-108.81,-107.0,-110.0,10000,0.756
+icr_mountaincar,MountainCar-v0 (ICR-RL shaped reward),margin_noclip,"margin, no clip",6,50000,-147.486,-114.835,-115.9,-110.0,8000,0.822
+icr_mountaincar,MountainCar-v0 (ICR-RL shaped reward),margin_noclip,"margin, no clip",7,50000,-120.687,-111.245,-118.3,-110.0,13500,0.732
+icr_mountaincar,MountainCar-v0 (ICR-RL shaped reward),margin_noclip,"margin, no clip",8,50000,-121.864,-122.87,-115.2,-110.0,9500,0.755
+icr_mountaincar,MountainCar-v0 (ICR-RL shaped reward),margin_noclip,"margin, no clip",9,50000,-145.111,-178.885,-192.8,-110.0,4000,0.808
+icr_mountaincar,MountainCar-v0 (ICR-RL shaped reward),mse_clip,"MSE, clip",0,50000,-188.521,-155.625,-130.6,-110.0,,0.776
+icr_mountaincar,MountainCar-v0 (ICR-RL shaped reward),mse_clip,"MSE, clip",1,50000,-155.022,-112.47,-112.4,-110.0,43500,0.943
+icr_mountaincar,MountainCar-v0 (ICR-RL shaped reward),mse_clip,"MSE, clip",2,50000,-161.044,-106.525,-102.9,-110.0,32000,1.026
+icr_mountaincar,MountainCar-v0 (ICR-RL shaped reward),mse_clip,"MSE, clip",3,50000,-178.469,-111.24,-114.1,-110.0,42500,0.798
+icr_mountaincar,MountainCar-v0 (ICR-RL shaped reward),mse_clip,"MSE, clip",4,50000,-184.853,-143.05,-108.0,-110.0,48500,0.767
+icr_mountaincar,MountainCar-v0 (ICR-RL shaped reward),mse_clip,"MSE, clip",5,50000,-161.105,-128.555,-109.1,-110.0,23500,0.797
+icr_mountaincar,MountainCar-v0 (ICR-RL shaped reward),mse_clip,"MSE, clip",6,50000,-154.858,-107.53,-107.8,-110.0,35500,0.738
+icr_mountaincar,MountainCar-v0 (ICR-RL shaped reward),mse_clip,"MSE, clip",7,50000,-168.766,-110.275,-109.1,-110.0,45000,0.756
+icr_mountaincar,MountainCar-v0 (ICR-RL shaped reward),mse_clip,"MSE, clip",8,50000,-174.641,-141.435,-200.0,-110.0,40500,0.783
+icr_mountaincar,MountainCar-v0 (ICR-RL shaped reward),mse_clip,"MSE, clip",9,50000,-168.605,-142.48,-136.9,-110.0,,0.769
+icr_mountaincar,MountainCar-v0 (ICR-RL shaped reward),mse_noclip,"MSE, no clip",0,50000,-200.0,-200.0,-200.0,-110.0,,0.748
+icr_mountaincar,MountainCar-v0 (ICR-RL shaped reward),mse_noclip,"MSE, no clip",1,50000,-194.587,-172.935,-127.4,-110.0,,0.995
+icr_mountaincar,MountainCar-v0 (ICR-RL shaped reward),mse_noclip,"MSE, no clip",2,50000,-188.431,-172.58,-127.9,-110.0,,1.081
+icr_mountaincar,MountainCar-v0 (ICR-RL shaped reward),mse_noclip,"MSE, no clip",3,50000,-200.0,-200.0,-200.0,-110.0,,0.821
+icr_mountaincar,MountainCar-v0 (ICR-RL shaped reward),mse_noclip,"MSE, no clip",4,50000,-199.681,-198.405,-200.0,-110.0,,0.796
+icr_mountaincar,MountainCar-v0 (ICR-RL shaped reward),mse_noclip,"MSE, no clip",5,50000,-200.0,-200.0,-200.0,-110.0,,0.7
+icr_mountaincar,MountainCar-v0 (ICR-RL shaped reward),mse_noclip,"MSE, no clip",6,50000,-190.769,-162.81,-145.4,-110.0,,0.804
+icr_mountaincar,MountainCar-v0 (ICR-RL shaped reward),mse_noclip,"MSE, no clip",7,50000,-180.944,-137.4,-149.5,-110.0,42500,0.791
+icr_mountaincar,MountainCar-v0 (ICR-RL shaped reward),mse_noclip,"MSE, no clip",8,50000,-199.786,-198.93,-200.0,-110.0,,0.823
+icr_mountaincar,MountainCar-v0 (ICR-RL shaped reward),mse_noclip,"MSE, no clip",9,50000,-199.348,-200.0,-200.0,-110.0,,0.715
+icr_mountaincar,MountainCar-v0 (ICR-RL shaped reward),icr_rl,ICR-RL,0,50000,-113.761,-113.5,-113.5,-110.0,,2.135
+icr_mountaincar,MountainCar-v0 (ICR-RL shaped reward),icr_rl,ICR-RL,1,50000,-109.974,-108.0,-108.0,-110.0,6000,2.132
+icr_mountaincar,MountainCar-v0 (ICR-RL shaped reward),icr_rl,ICR-RL,2,50000,-113.386,-112.3,-112.3,-110.0,,2.118
+icr_mountaincar,MountainCar-v0 (ICR-RL shaped reward),icr_rl,ICR-RL,3,50000,-115.323,-115.0,-115.0,-110.0,,2.149
+icr_mountaincar,MountainCar-v0 (ICR-RL shaped reward),icr_rl,ICR-RL,4,50000,-108.252,-107.3,-107.3,-110.0,1000,2.134
+icr_mountaincar,MountainCar-v0 (ICR-RL shaped reward),icr_rl,ICR-RL,5,50000,-107.382,-107.2,-107.2,-110.0,1500,2.109
+icr_mountaincar,MountainCar-v0 (ICR-RL shaped reward),icr_rl,ICR-RL,6,50000,-125.52,-124.0,-124.0,-110.0,,2.122
+icr_mountaincar,MountainCar-v0 (ICR-RL shaped reward),icr_rl,ICR-RL,7,50000,-126.006,-125.6,-125.6,-110.0,,2.11
+icr_mountaincar,MountainCar-v0 (ICR-RL shaped reward),icr_rl,ICR-RL,8,50000,-110.672,-109.4,-109.4,-110.0,2500,2.129
+icr_mountaincar,MountainCar-v0 (ICR-RL shaped reward),icr_rl,ICR-RL,9,50000,-107.691,-106.7,-106.7,-110.0,1500,2.119
+icr_mountaincar,MountainCar-v0 (ICR-RL shaped reward),ppo,PPO,0,50000,-200.0,-200.0,-200.0,-110.0,,0.009
+icr_mountaincar,MountainCar-v0 (ICR-RL shaped reward),ppo,PPO,1,50000,-200.0,-200.0,-200.0,-110.0,,0.009
+icr_mountaincar,MountainCar-v0 (ICR-RL shaped reward),ppo,PPO,2,50000,-200.0,-200.0,-200.0,-110.0,,0.009
+icr_mountaincar,MountainCar-v0 (ICR-RL shaped reward),ppo,PPO,3,50000,-200.0,-200.0,-200.0,-110.0,,0.009
+icr_mountaincar,MountainCar-v0 (ICR-RL shaped reward),ppo,PPO,4,50000,-200.0,-200.0,-200.0,-110.0,,0.009
+icr_mountaincar,MountainCar-v0 (ICR-RL shaped reward),ppo,PPO,5,50000,-200.0,-200.0,-200.0,-110.0,,0.009
+icr_mountaincar,MountainCar-v0 (ICR-RL shaped reward),ppo,PPO,6,50000,-200.0,-200.0,-200.0,-110.0,,0.009
+icr_mountaincar,MountainCar-v0 (ICR-RL shaped reward),ppo,PPO,7,50000,-200.0,-200.0,-200.0,-110.0,,0.009
+icr_mountaincar,MountainCar-v0 (ICR-RL shaped reward),ppo,PPO,8,50000,-200.0,-200.0,-200.0,-110.0,,0.009
+icr_mountaincar,MountainCar-v0 (ICR-RL shaped reward),ppo,PPO,9,50000,-200.0,-200.0,-200.0,-110.0,,0.009
+icr_mountaincar,MountainCar-v0 (ICR-RL shaped reward),trpo,TRPO,0,50000,-200.0,-200.0,-200.0,-110.0,,0.007
+icr_mountaincar,MountainCar-v0 (ICR-RL shaped reward),trpo,TRPO,1,50000,-192.623,-200.0,-200.0,-110.0,,0.007
+icr_mountaincar,MountainCar-v0 (ICR-RL shaped reward),trpo,TRPO,2,50000,-190.54,-200.0,-200.0,-110.0,,0.007
+icr_mountaincar,MountainCar-v0 (ICR-RL shaped reward),trpo,TRPO,3,50000,-199.881,-200.0,-200.0,-110.0,,0.007
+icr_mountaincar,MountainCar-v0 (ICR-RL shaped reward),trpo,TRPO,4,50000,-196.106,-195.745,-199.8,-110.0,,0.007
+icr_mountaincar,MountainCar-v0 (ICR-RL shaped reward),trpo,TRPO,5,50000,-192.373,-186.325,-191.9,-110.0,,0.007
+icr_mountaincar,MountainCar-v0 (ICR-RL shaped reward),trpo,TRPO,6,50000,-188.784,-200.0,-200.0,-110.0,,0.007
+icr_mountaincar,MountainCar-v0 (ICR-RL shaped reward),trpo,TRPO,7,50000,-198.137,-200.0,-200.0,-110.0,,0.007
+icr_mountaincar,MountainCar-v0 (ICR-RL shaped reward),trpo,TRPO,8,50000,-196.756,-199.645,-200.0,-110.0,,0.007
+icr_mountaincar,MountainCar-v0 (ICR-RL shaped reward),trpo,TRPO,9,50000,-199.954,-200.0,-200.0,-110.0,,0.007
+icr_acrobot,Acrobot-v1 (ICR-RL shaped reward),best,"PHI-DQN (warm start, margin, clip)",0,10000,-107.918,-92.235,-86.3,-100.0,600,0.402
+icr_acrobot,Acrobot-v1 (ICR-RL shaped reward),best,"PHI-DQN (warm start, margin, clip)",1,10000,-103.112,-83.115,-86.2,-100.0,700,0.497
+icr_acrobot,Acrobot-v1 (ICR-RL shaped reward),best,"PHI-DQN (warm start, margin, clip)",2,10000,-105.714,-84.91,-116.9,-100.0,600,0.707
+icr_acrobot,Acrobot-v1 (ICR-RL shaped reward),best,"PHI-DQN (warm start, margin, clip)",3,10000,-119.715,-94.66,-82.8,-100.0,1200,0.477
+icr_acrobot,Acrobot-v1 (ICR-RL shaped reward),best,"PHI-DQN (warm start, margin, clip)",4,10000,-110.937,-91.54,-86.1,-100.0,600,0.41
+icr_acrobot,Acrobot-v1 (ICR-RL shaped reward),best,"PHI-DQN (warm start, margin, clip)",5,10000,-127.07,-84.84,-91.2,-100.0,2800,0.458
+icr_acrobot,Acrobot-v1 (ICR-RL shaped reward),best,"PHI-DQN (warm start, margin, clip)",6,10000,-115.793,-90.39,-88.3,-100.0,600,0.382
+icr_acrobot,Acrobot-v1 (ICR-RL shaped reward),best,"PHI-DQN (warm start, margin, clip)",7,10000,-126.198,-106.34,-84.1,-100.0,2100,0.491
+icr_acrobot,Acrobot-v1 (ICR-RL shaped reward),best,"PHI-DQN (warm start, margin, clip)",8,10000,-125.226,-91.165,-84.5,-100.0,600,0.427
+icr_acrobot,Acrobot-v1 (ICR-RL shaped reward),best,"PHI-DQN (warm start, margin, clip)",9,10000,-139.218,-88.11,-87.6,-100.0,900,0.556
+icr_acrobot,Acrobot-v1 (ICR-RL shaped reward),dqn,DQN,0,10000,-199.585,-119.475,-106.5,-100.0,5700,0.043
+icr_acrobot,Acrobot-v1 (ICR-RL shaped reward),dqn,DQN,1,10000,-170.155,-84.52,-75.9,-100.0,2400,0.038
+icr_acrobot,Acrobot-v1 (ICR-RL shaped reward),dqn,DQN,2,10000,-183.936,-137.37,-134.8,-100.0,5700,0.103
+icr_acrobot,Acrobot-v1 (ICR-RL shaped reward),dqn,DQN,3,10000,-162.521,-89.835,-90.0,-100.0,3100,0.039
+icr_acrobot,Acrobot-v1 (ICR-RL shaped reward),dqn,DQN,4,10000,-156.536,-96.98,-84.5,-100.0,2700,0.036
+icr_acrobot,Acrobot-v1 (ICR-RL shaped reward),dqn,DQN,5,10000,-168.53,-122.58,-180.6,-100.0,2300,0.04
+icr_acrobot,Acrobot-v1 (ICR-RL shaped reward),dqn,DQN,6,10000,-168.959,-83.43,-82.7,-100.0,2800,0.036
+icr_acrobot,Acrobot-v1 (ICR-RL shaped reward),dqn,DQN,7,10000,-169.296,-87.665,-80.8,-100.0,2500,0.038
+icr_acrobot,Acrobot-v1 (ICR-RL shaped reward),dqn,DQN,8,10000,-192.943,-97.005,-102.0,-100.0,3900,0.039
+icr_acrobot,Acrobot-v1 (ICR-RL shaped reward),dqn,DQN,9,10000,-182.191,-107.735,-265.6,-100.0,2700,0.042
+icr_acrobot,Acrobot-v1 (ICR-RL shaped reward),margin_noclip,"margin, no clip",0,10000,-107.918,-92.235,-86.3,-100.0,600,0.407
+icr_acrobot,Acrobot-v1 (ICR-RL shaped reward),margin_noclip,"margin, no clip",1,10000,-103.112,-83.115,-86.2,-100.0,700,0.423
+icr_acrobot,Acrobot-v1 (ICR-RL shaped reward),margin_noclip,"margin, no clip",2,10000,-105.714,-84.91,-116.9,-100.0,600,0.714
+icr_acrobot,Acrobot-v1 (ICR-RL shaped reward),margin_noclip,"margin, no clip",3,10000,-119.715,-94.66,-82.8,-100.0,1200,0.493
+icr_acrobot,Acrobot-v1 (ICR-RL shaped reward),margin_noclip,"margin, no clip",4,10000,-110.937,-91.54,-86.1,-100.0,600,0.411
+icr_acrobot,Acrobot-v1 (ICR-RL shaped reward),margin_noclip,"margin, no clip",5,10000,-127.07,-84.84,-91.2,-100.0,2800,0.463
+icr_acrobot,Acrobot-v1 (ICR-RL shaped reward),margin_noclip,"margin, no clip",6,10000,-115.793,-90.39,-88.3,-100.0,600,0.374
+icr_acrobot,Acrobot-v1 (ICR-RL shaped reward),margin_noclip,"margin, no clip",7,10000,-126.198,-106.34,-84.1,-100.0,2100,0.493
+icr_acrobot,Acrobot-v1 (ICR-RL shaped reward),margin_noclip,"margin, no clip",8,10000,-125.226,-91.165,-84.5,-100.0,600,0.421
+icr_acrobot,Acrobot-v1 (ICR-RL shaped reward),margin_noclip,"margin, no clip",9,10000,-139.218,-88.11,-87.6,-100.0,900,0.556
+icr_acrobot,Acrobot-v1 (ICR-RL shaped reward),mse_clip,"MSE, clip",0,10000,-310.764,-100.445,-93.2,-100.0,6200,0.454
+icr_acrobot,Acrobot-v1 (ICR-RL shaped reward),mse_clip,"MSE, clip",1,10000,-153.122,-93.61,-80.0,-100.0,1400,0.629
+icr_acrobot,Acrobot-v1 (ICR-RL shaped reward),mse_clip,"MSE, clip",2,10000,-147.364,-102.615,-78.1,-100.0,1300,0.558
+icr_acrobot,Acrobot-v1 (ICR-RL shaped reward),mse_clip,"MSE, clip",3,10000,-489.048,-500.0,-500.0,-100.0,,0.589
+icr_acrobot,Acrobot-v1 (ICR-RL shaped reward),mse_clip,"MSE, clip",4,10000,-148.808,-108.42,-129.9,-100.0,1400,0.428
+icr_acrobot,Acrobot-v1 (ICR-RL shaped reward),mse_clip,"MSE, clip",5,10000,-362.31,-101.635,-110.8,-100.0,7200,0.519
+icr_acrobot,Acrobot-v1 (ICR-RL shaped reward),mse_clip,"MSE, clip",6,10000,-167.059,-102.755,-85.7,-100.0,1200,0.344
+icr_acrobot,Acrobot-v1 (ICR-RL shaped reward),mse_clip,"MSE, clip",7,10000,-136.92,-83.915,-81.6,-100.0,1500,0.488
+icr_acrobot,Acrobot-v1 (ICR-RL shaped reward),mse_clip,"MSE, clip",8,10000,-259.506,-102.205,-88.0,-100.0,5200,0.481
+icr_acrobot,Acrobot-v1 (ICR-RL shaped reward),mse_clip,"MSE, clip",9,10000,-360.888,-125.255,-118.9,-100.0,6900,0.446
+icr_acrobot,Acrobot-v1 (ICR-RL shaped reward),mse_noclip,"MSE, no clip",0,10000,-310.764,-100.445,-93.2,-100.0,6200,0.448
+icr_acrobot,Acrobot-v1 (ICR-RL shaped reward),mse_noclip,"MSE, no clip",1,10000,-153.122,-93.61,-80.0,-100.0,1400,0.633
+icr_acrobot,Acrobot-v1 (ICR-RL shaped reward),mse_noclip,"MSE, no clip",2,10000,-147.364,-102.615,-78.1,-100.0,1300,0.524
+icr_acrobot,Acrobot-v1 (ICR-RL shaped reward),mse_noclip,"MSE, no clip",3,10000,-489.048,-500.0,-500.0,-100.0,,0.591
+icr_acrobot,Acrobot-v1 (ICR-RL shaped reward),mse_noclip,"MSE, no clip",4,10000,-148.808,-108.42,-129.9,-100.0,1400,0.423
+icr_acrobot,Acrobot-v1 (ICR-RL shaped reward),mse_noclip,"MSE, no clip",5,10000,-362.31,-101.635,-110.8,-100.0,7200,0.514
+icr_acrobot,Acrobot-v1 (ICR-RL shaped reward),mse_noclip,"MSE, no clip",6,10000,-167.059,-102.755,-85.7,-100.0,1200,0.346
+icr_acrobot,Acrobot-v1 (ICR-RL shaped reward),mse_noclip,"MSE, no clip",7,10000,-136.92,-83.915,-81.6,-100.0,1500,0.494
+icr_acrobot,Acrobot-v1 (ICR-RL shaped reward),mse_noclip,"MSE, no clip",8,10000,-259.506,-102.205,-88.0,-100.0,5200,0.481
+icr_acrobot,Acrobot-v1 (ICR-RL shaped reward),mse_noclip,"MSE, no clip",9,10000,-360.888,-125.255,-118.9,-100.0,6900,0.422
+icr_acrobot,Acrobot-v1 (ICR-RL shaped reward),icr_rl,ICR-RL,0,10000,-140.027,-103.2,-103.2,-100.0,,0.123
+icr_acrobot,Acrobot-v1 (ICR-RL shaped reward),icr_rl,ICR-RL,1,10000,-139.359,-125.6,-125.6,-100.0,,0.116
+icr_acrobot,Acrobot-v1 (ICR-RL shaped reward),icr_rl,ICR-RL,2,10000,-99.252,-80.2,-80.2,-100.0,1000,0.09
+icr_acrobot,Acrobot-v1 (ICR-RL shaped reward),icr_rl,ICR-RL,3,10000,-136.155,-90.0,-90.0,-100.0,3000,0.094
+icr_acrobot,Acrobot-v1 (ICR-RL shaped reward),icr_rl,ICR-RL,4,10000,-106.349,-82.2,-82.2,-100.0,500,0.1
+icr_acrobot,Acrobot-v1 (ICR-RL shaped reward),icr_rl,ICR-RL,5,10000,-112.112,-91.7,-91.7,-100.0,1000,0.097
+icr_acrobot,Acrobot-v1 (ICR-RL shaped reward),icr_rl,ICR-RL,6,10000,-135.257,-125.2,-125.2,-100.0,500,0.115
+icr_acrobot,Acrobot-v1 (ICR-RL shaped reward),icr_rl,ICR-RL,7,10000,-99.875,-78.5,-78.5,-100.0,1000,0.084
+icr_acrobot,Acrobot-v1 (ICR-RL shaped reward),icr_rl,ICR-RL,8,10000,-116.665,-99.5,-99.5,-100.0,1500,0.082
+icr_acrobot,Acrobot-v1 (ICR-RL shaped reward),icr_rl,ICR-RL,9,10000,-115.531,-96.6,-96.6,-100.0,1500,0.086
+icr_acrobot,Acrobot-v1 (ICR-RL shaped reward),ppo,PPO,0,10000,-471.101,-355.505,-347.9,-100.0,,0.011
+icr_acrobot,Acrobot-v1 (ICR-RL shaped reward),ppo,PPO,1,10000,-376.921,-135.105,-115.9,-100.0,,0.009
+icr_acrobot,Acrobot-v1 (ICR-RL shaped reward),ppo,PPO,2,10000,-291.708,-107.745,-91.2,-100.0,8200,0.008
+icr_acrobot,Acrobot-v1 (ICR-RL shaped reward),ppo,PPO,3,10000,-169.532,-78.115,-78.1,-100.0,2100,0.005
+icr_acrobot,Acrobot-v1 (ICR-RL shaped reward),ppo,PPO,4,10000,-440.96,-485.24,-500.0,-100.0,,0.01
+icr_acrobot,Acrobot-v1 (ICR-RL shaped reward),ppo,PPO,5,10000,-260.062,-94.69,-91.7,-100.0,4100,0.007
+icr_acrobot,Acrobot-v1 (ICR-RL shaped reward),ppo,PPO,6,10000,-118.798,-90.385,-90.3,-100.0,2100,0.004
+icr_acrobot,Acrobot-v1 (ICR-RL shaped reward),ppo,PPO,7,10000,-201.135,-83.05,-83.4,-100.0,6200,0.006
+icr_acrobot,Acrobot-v1 (ICR-RL shaped reward),ppo,PPO,8,10000,-321.119,-85.97,-79.1,-100.0,8200,0.008
+icr_acrobot,Acrobot-v1 (ICR-RL shaped reward),ppo,PPO,9,10000,-490.025,-450.125,-447.5,-100.0,,0.011
+icr_acrobot,Acrobot-v1 (ICR-RL shaped reward),trpo,TRPO,0,10000,-478.94,-500.0,-500.0,-100.0,,0.01
+icr_acrobot,Acrobot-v1 (ICR-RL shaped reward),trpo,TRPO,1,10000,-497.04,-500.0,-500.0,-100.0,,0.011
+icr_acrobot,Acrobot-v1 (ICR-RL shaped reward),trpo,TRPO,2,10000,-353.358,-294.44,-175.4,-100.0,,0.009
+icr_acrobot,Acrobot-v1 (ICR-RL shaped reward),trpo,TRPO,3,10000,-212.22,-175.56,-168.8,-100.0,,0.006
+icr_acrobot,Acrobot-v1 (ICR-RL shaped reward),trpo,TRPO,4,10000,-413.422,-304.46,-256.4,-100.0,,0.01
+icr_acrobot,Acrobot-v1 (ICR-RL shaped reward),trpo,TRPO,5,10000,-479.622,-447.295,-437.4,-100.0,,0.01
+icr_acrobot,Acrobot-v1 (ICR-RL shaped reward),trpo,TRPO,6,10000,-458.81,-500.0,-500.0,-100.0,,0.01
+icr_acrobot,Acrobot-v1 (ICR-RL shaped reward),trpo,TRPO,7,10000,-465.151,-498.805,-500.0,-100.0,,0.01
+icr_acrobot,Acrobot-v1 (ICR-RL shaped reward),trpo,TRPO,8,10000,-500.0,-500.0,-500.0,-100.0,,0.011
+icr_acrobot,Acrobot-v1 (ICR-RL shaped reward),trpo,TRPO,9,10000,-500.0,-500.0,-500.0,-100.0,,0.011
+acrobot,Acrobot-v1 (original reward),best,"PHI-DQN (warm start, margin, clip)",0,10000,-291.42,-93.43,-87.0,-100.0,4100,0.888
+acrobot,Acrobot-v1 (original reward),best,"PHI-DQN (warm start, margin, clip)",1,10000,-240.226,-96.805,-124.3,-100.0,4100,0.884
+acrobot,Acrobot-v1 (original reward),best,"PHI-DQN (warm start, margin, clip)",2,10000,-500.0,-500.0,-500.0,-100.0,,1.069
+acrobot,Acrobot-v1 (original reward),best,"PHI-DQN (warm start, margin, clip)",3,10000,-235.531,-86.52,-99.4,-100.0,6600,0.568
+acrobot,Acrobot-v1 (original reward),best,"PHI-DQN (warm start, margin, clip)",4,10000,-479.274,-396.61,-82.9,-100.0,9600,0.881
+acrobot,Acrobot-v1 (original reward),best,"PHI-DQN (warm start, margin, clip)",5,10000,-294.724,-100.305,-126.8,-100.0,5900,0.662
+acrobot,Acrobot-v1 (original reward),best,"PHI-DQN (warm start, margin, clip)",6,10000,-313.893,-119.905,-90.9,-100.0,6600,0.681
+acrobot,Acrobot-v1 (original reward),best,"PHI-DQN (warm start, margin, clip)",7,10000,-326.776,-79.915,-78.3,-100.0,6000,0.762
+acrobot,Acrobot-v1 (original reward),best,"PHI-DQN (warm start, margin, clip)",8,10000,-260.807,-91.925,-83.6,-100.0,4600,0.547
+acrobot,Acrobot-v1 (original reward),best,"PHI-DQN (warm start, margin, clip)",9,10000,-199.341,-92.77,-87.9,-100.0,2800,0.481
+acrobot,Acrobot-v1 (original reward),dqn,DQN,0,10000,-478.713,-434.28,-500.0,-100.0,,0.057
+acrobot,Acrobot-v1 (original reward),dqn,DQN,1,10000,-420.022,-338.99,-500.0,-100.0,,0.055
+acrobot,Acrobot-v1 (original reward),dqn,DQN,2,10000,-393.47,-292.755,-315.2,-100.0,9600,0.052
+acrobot,Acrobot-v1 (original reward),dqn,DQN,3,10000,-385.448,-267.74,-132.7,-100.0,,0.053
+acrobot,Acrobot-v1 (original reward),dqn,DQN,4,10000,-465.465,-435.705,-500.0,-100.0,,0.056
+acrobot,Acrobot-v1 (original reward),dqn,DQN,5,10000,-357.452,-229.48,-254.1,-100.0,,0.051
+acrobot,Acrobot-v1 (original reward),dqn,DQN,6,10000,-440.873,-450.38,-500.0,-100.0,,0.052
+acrobot,Acrobot-v1 (original reward),dqn,DQN,7,10000,-438.252,-435.96,-145.4,-100.0,,0.057
+acrobot,Acrobot-v1 (original reward),dqn,DQN,8,10000,-391.018,-394.495,-459.6,-100.0,,0.053
+acrobot,Acrobot-v1 (original reward),dqn,DQN,9,10000,-451.718,-474.64,-332.5,-100.0,,0.054
+acrobot,Acrobot-v1 (original reward),cold,"PHI-DQN, cold start",0,10000,-496.737,-500.0,-500.0,-100.0,,1.143
+acrobot,Acrobot-v1 (original reward),cold,"PHI-DQN, cold start",1,10000,-486.823,-491.84,-451.5,-100.0,,1.361
+acrobot,Acrobot-v1 (original reward),cold,"PHI-DQN, cold start",2,10000,-454.443,-373.145,-500.0,-100.0,,0.892
+acrobot,Acrobot-v1 (original reward),cold,"PHI-DQN, cold start",3,10000,-500.0,-500.0,-500.0,-100.0,,0.969
+acrobot,Acrobot-v1 (original reward),cold,"PHI-DQN, cold start",4,10000,-499.99,-500.0,-500.0,-100.0,,0.953
+acrobot,Acrobot-v1 (original reward),cold,"PHI-DQN, cold start",5,10000,-491.458,-500.0,-500.0,-100.0,,0.94
+acrobot,Acrobot-v1 (original reward),cold,"PHI-DQN, cold start",6,10000,-443.203,-333.6,-233.2,-100.0,1400,0.915
+acrobot,Acrobot-v1 (original reward),cold,"PHI-DQN, cold start",7,10000,-475.59,-441.325,-404.4,-100.0,,0.961
+acrobot,Acrobot-v1 (original reward),cold,"PHI-DQN, cold start",8,10000,-490.68,-453.4,-380.8,-100.0,,0.949
+acrobot,Acrobot-v1 (original reward),cold,"PHI-DQN, cold start",9,10000,-495.481,-500.0,-500.0,-100.0,,0.738
+acrobot,Acrobot-v1 (original reward),icr_rl,ICR-RL,0,10000,-500.0,-500.0,-500.0,-100.0,,0.12
+acrobot,Acrobot-v1 (original reward),icr_rl,ICR-RL,1,10000,-500.0,-500.0,-500.0,-100.0,,0.155
+acrobot,Acrobot-v1 (original reward),icr_rl,ICR-RL,2,10000,-495.584,-495.4,-495.4,-100.0,,0.162
+acrobot,Acrobot-v1 (original reward),icr_rl,ICR-RL,3,10000,-474.656,-473.6,-473.6,-100.0,,0.167
+acrobot,Acrobot-v1 (original reward),icr_rl,ICR-RL,4,10000,-488.864,-488.4,-488.4,-100.0,,0.167
+acrobot,Acrobot-v1 (original reward),icr_rl,ICR-RL,5,10000,-476.864,-475.9,-475.9,-100.0,,0.167
+acrobot,Acrobot-v1 (original reward),icr_rl,ICR-RL,6,10000,-500.0,-500.0,-500.0,-100.0,,0.168
+acrobot,Acrobot-v1 (original reward),icr_rl,ICR-RL,7,10000,-500.0,-500.0,-500.0,-100.0,,0.166
+acrobot,Acrobot-v1 (original reward),icr_rl,ICR-RL,8,10000,-350.883,-136.3,-136.3,-100.0,,0.186
+acrobot,Acrobot-v1 (original reward),icr_rl,ICR-RL,9,10000,-500.0,-500.0,-500.0,-100.0,,0.168
+acrobot,Acrobot-v1 (original reward),ppo,PPO,0,10000,-500.0,-500.0,-500.0,-100.0,,0.011
+acrobot,Acrobot-v1 (original reward),ppo,PPO,1,10000,-495.326,-476.63,-475.4,-100.0,,0.011
+acrobot,Acrobot-v1 (original reward),ppo,PPO,2,10000,-442.958,-395.69,-390.2,-100.0,,0.01
+acrobot,Acrobot-v1 (original reward),ppo,PPO,3,10000,-389.191,-153.625,-146.9,-100.0,,0.01
+acrobot,Acrobot-v1 (original reward),ppo,PPO,4,10000,-464.76,-491.19,-500.0,-100.0,,0.011
+acrobot,Acrobot-v1 (original reward),ppo,PPO,5,10000,-492.2,-500.0,-500.0,-100.0,,0.011
+acrobot,Acrobot-v1 (original reward),ppo,PPO,6,10000,-214.253,-99.945,-99.7,-100.0,8200,0.006
+acrobot,Acrobot-v1 (original reward),ppo,PPO,7,10000,-345.848,-166.725,-156.6,-100.0,,0.009
+acrobot,Acrobot-v1 (original reward),ppo,PPO,8,10000,-330.684,-126.535,-125.4,-100.0,,0.008
+acrobot,Acrobot-v1 (original reward),ppo,PPO,9,10000,-460.252,-301.26,-290.8,-100.0,,0.01
+acrobot,Acrobot-v1 (original reward),trpo,TRPO,0,10000,-457.503,-500.0,-500.0,-100.0,,0.01
+acrobot,Acrobot-v1 (original reward),trpo,TRPO,1,10000,-495.996,-486.68,-500.0,-100.0,,0.011
+acrobot,Acrobot-v1 (original reward),trpo,TRPO,2,10000,-490.955,-500.0,-500.0,-100.0,,0.011
+acrobot,Acrobot-v1 (original reward),trpo,TRPO,3,10000,-500.0,-500.0,-500.0,-100.0,,0.011
+acrobot,Acrobot-v1 (original reward),trpo,TRPO,4,10000,-305.917,-338.33,-192.6,-100.0,,0.008
+acrobot,Acrobot-v1 (original reward),trpo,TRPO,5,10000,-463.931,-377.945,-343.9,-100.0,,0.01
+acrobot,Acrobot-v1 (original reward),trpo,TRPO,6,10000,-203.098,-257.39,-155.4,-100.0,,0.006
+acrobot,Acrobot-v1 (original reward),trpo,TRPO,7,10000,-440.897,-401.57,-367.9,-100.0,,0.01
+acrobot,Acrobot-v1 (original reward),trpo,TRPO,8,10000,-500.0,-500.0,-500.0,-100.0,,0.011
+acrobot,Acrobot-v1 (original reward),trpo,TRPO,9,10000,-382.16,-260.535,-400.6,-100.0,,0.009
+icr_cartpole,CartPole-v1 (ICR-RL shaped reward),adaptive,PHI-DQN (adaptive),0,50000,483.265,500.0,500.0,475.0,5000,1.555
+icr_cartpole,CartPole-v1 (ICR-RL shaped reward),adaptive,PHI-DQN (adaptive),1,50000,482.075,500.0,500.0,475.0,3500,1.54
+icr_cartpole,CartPole-v1 (ICR-RL shaped reward),adaptive,PHI-DQN (adaptive),2,50000,482.316,500.0,500.0,475.0,4500,1.542
+icr_cartpole,CartPole-v1 (ICR-RL shaped reward),adaptive,PHI-DQN (adaptive),3,50000,482.538,500.0,500.0,475.0,5500,1.533
+icr_cartpole,CartPole-v1 (ICR-RL shaped reward),adaptive,PHI-DQN (adaptive),4,50000,486.214,500.0,500.0,475.0,4000,1.533
+icr_cartpole,CartPole-v1 (ICR-RL shaped reward),adaptive,PHI-DQN (adaptive),5,50000,479.773,500.0,500.0,475.0,5000,1.531
+icr_cartpole,CartPole-v1 (ICR-RL shaped reward),adaptive,PHI-DQN (adaptive),6,50000,485.665,500.0,500.0,475.0,4500,1.537
+icr_cartpole,CartPole-v1 (ICR-RL shaped reward),adaptive,PHI-DQN (adaptive),7,50000,480.247,500.0,500.0,475.0,4500,1.552
+icr_cartpole,CartPole-v1 (ICR-RL shaped reward),adaptive,PHI-DQN (adaptive),8,50000,480.303,500.0,500.0,475.0,4000,1.564
+icr_cartpole,CartPole-v1 (ICR-RL shaped reward),adaptive,PHI-DQN (adaptive),9,50000,479.912,500.0,500.0,475.0,5500,1.415
+acrobot,Acrobot-v1 (original reward),adaptive,PHI-DQN (adaptive),0,10000,-351.068,-383.155,-500.0,-100.0,4100,0.734
+acrobot,Acrobot-v1 (original reward),adaptive,PHI-DQN (adaptive),1,10000,-353.195,-347.375,-181.4,-100.0,5600,0.882
+acrobot,Acrobot-v1 (original reward),adaptive,PHI-DQN (adaptive),2,10000,-500.0,-500.0,-500.0,-100.0,,1.163
+acrobot,Acrobot-v1 (original reward),adaptive,PHI-DQN (adaptive),3,10000,-197.158,-119.55,-114.4,-100.0,2600,0.619
+acrobot,Acrobot-v1 (original reward),adaptive,PHI-DQN (adaptive),4,10000,-479.274,-396.61,-82.9,-100.0,9600,1.058
+acrobot,Acrobot-v1 (original reward),adaptive,PHI-DQN (adaptive),5,10000,-290.802,-87.0,-78.1,-100.0,5900,0.797
+acrobot,Acrobot-v1 (original reward),adaptive,PHI-DQN (adaptive),6,10000,-315.558,-98.945,-116.2,-100.0,5300,0.839
+acrobot,Acrobot-v1 (original reward),adaptive,PHI-DQN (adaptive),7,10000,-487.325,-500.0,-500.0,-100.0,,1.152
+acrobot,Acrobot-v1 (original reward),adaptive,PHI-DQN (adaptive),8,10000,-228.062,-109.15,-111.4,-100.0,3100,0.599
+acrobot,Acrobot-v1 (original reward),adaptive,PHI-DQN (adaptive),9,10000,-379.715,-334.96,-121.2,-100.0,2800,0.361
+lunarlander,LunarLander-v3 (original reward),adaptive,PHI-DQN (adaptive),0,100000,43.1761,169.5964,61.5904,200.0,63000,1.236
+lunarlander,LunarLander-v3 (original reward),adaptive,PHI-DQN (adaptive),1,100000,9.0736,117.8665,151.2479,200.0,63000,0.568
+lunarlander,LunarLander-v3 (original reward),adaptive,PHI-DQN (adaptive),2,100000,56.9012,179.1698,199.0354,200.0,45000,0.543
+lunarlander,LunarLander-v3 (original reward),adaptive,PHI-DQN (adaptive),3,100000,59.7749,162.6101,154.8495,200.0,44000,0.536
+lunarlander,LunarLander-v3 (original reward),adaptive,PHI-DQN (adaptive),4,100000,-12.0135,70.2807,96.4368,200.0,,0.578
+lunarlander,LunarLander-v3 (original reward),adaptive,PHI-DQN (adaptive),5,100000,7.0695,168.5314,163.5705,200.0,49000,0.569
+lunarlander,LunarLander-v3 (original reward),adaptive,PHI-DQN (adaptive),6,100000,63.3895,168.6898,36.0847,200.0,39000,0.61
+lunarlander,LunarLander-v3 (original reward),adaptive,PHI-DQN (adaptive),7,100000,35.7468,104.8943,134.6814,200.0,40000,1.043
+lunarlander,LunarLander-v3 (original reward),adaptive,PHI-DQN (adaptive),8,100000,104.264,211.61,240.6716,200.0,46000,0.821
+lunarlander,LunarLander-v3 (original reward),adaptive,PHI-DQN (adaptive),9,100000,83.5106,220.4077,225.9249,200.0,51000,1.51
+acrobot,Acrobot-v1 (original reward),margin_noclip,margin_noclip,0,10000,-284.77299999999997,-99.605,-101.3,-100.0,4100,0.8329722222222222
+acrobot,Acrobot-v1 (original reward),mse_clip,mse_clip,0,10000,-496.73699999999997,-500.0,-500.0,-100.0,,0.9713055555555555
+acrobot,Acrobot-v1 (original reward),mse_noclip,mse_noclip,0,10000,-496.73699999999997,-500.0,-500.0,-100.0,,0.9742500000000001
+lunarlander,LunarLander-v3 (original reward),best,best,0,100000,-84.22248689974003,7.0721977257479764,12.26133369145385,200.0,,2.492583333333333
+lunarlander,LunarLander-v3 (original reward),dqn,dqn,0,100000,86.42677292302459,173.79242110386483,170.1084034354507,200.0,79000,0.298
+lunarlander,LunarLander-v3 (original reward),margin_noclip,margin_noclip,0,100000,-36.851188484316296,26.648741716383977,-139.47963766394793,200.0,51000,2.367777777777778
+lunarlander,LunarLander-v3 (original reward),mse_clip,mse_clip,0,100000,-165.23082102441077,-187.0067422091746,-63.309756693221004,200.0,,2.315888888888889
+lunarlander,LunarLander-v3 (original reward),mse_noclip,mse_noclip,0,100000,-231.36121383136094,-276.95523136716156,59.329471306368575,200.0,,2.27025
+acrobot,Acrobot-v1 (original reward),margin_noclip,margin_noclip,1,10000,-362.47700000000003,-196.12,-94.9,-100.0,4100,0.8367222222222221
+acrobot,Acrobot-v1 (original reward),mse_clip,mse_clip,1,10000,-488.455,-500.0,-500.0,-100.0,,0.9884722222222222
+acrobot,Acrobot-v1 (original reward),mse_noclip,mse_noclip,1,10000,-488.455,-500.0,-500.0,-100.0,,0.9829166666666667
+lunarlander,LunarLander-v3 (original reward),best,best,1,100000,-19.871266966829502,94.55012579120752,78.15082098355307,200.0,58000,2.4345000000000003
+lunarlander,LunarLander-v3 (original reward),dqn,dqn,1,100000,28.230551482258242,93.51935267563212,54.86035228859193,200.0,56000,0.30088888888888893
+lunarlander,LunarLander-v3 (original reward),margin_noclip,margin_noclip,1,100000,-22.64063226952396,79.83264432292327,121.11173608866929,200.0,45000,2.2504444444444447
+lunarlander,LunarLander-v3 (original reward),mse_clip,mse_clip,1,100000,-109.85948263432978,-100.41945089716091,-185.65546158158492,200.0,,2.3444166666666666
+lunarlander,LunarLander-v3 (original reward),mse_noclip,mse_noclip,1,100000,-234.4697554109085,-519.012738145476,-324.31670393858656,200.0,,2.1935555555555557
+acrobot,Acrobot-v1 (original reward),margin_noclip,margin_noclip,2,10000,-500.0,-500.0,-500.0,-100.0,,0.9898333333333333
+acrobot,Acrobot-v1 (original reward),mse_clip,mse_clip,2,10000,-500.0,-500.0,-500.0,-100.0,,0.9849722222222222
+acrobot,Acrobot-v1 (original reward),mse_noclip,mse_noclip,2,10000,-500.0,-500.0,-500.0,-100.0,,0.9846388888888888
+lunarlander,LunarLander-v3 (original reward),best,best,2,100000,13.42949630949656,78.48751646198515,116.53546616869012,200.0,41000,2.273972222222222
+lunarlander,LunarLander-v3 (original reward),dqn,dqn,2,100000,9.454796678664916,150.02985150968394,59.778270985276116,200.0,81000,0.29844444444444446
+lunarlander,LunarLander-v3 (original reward),margin_noclip,margin_noclip,2,100000,-127.75909035597516,-3.060391865049901,31.40314367787463,200.0,,2.1727777777777777
+lunarlander,LunarLander-v3 (original reward),mse_clip,mse_clip,2,100000,-45.401094620636556,83.98307391223311,76.16708791859455,200.0,41000,2.1708333333333334
+lunarlander,LunarLander-v3 (original reward),mse_noclip,mse_noclip,2,100000,-107.00344496821187,-334.00330987741023,-128.71869773375886,200.0,41000,2.0078888888888886
+acrobot,Acrobot-v1 (original reward),margin_noclip,margin_noclip,3,10000,-201.269,-82.11,-81.1,-100.0,5100,0.5086666666666667
+acrobot,Acrobot-v1 (original reward),mse_clip,mse_clip,3,10000,-500.0,-500.0,-500.0,-100.0,,0.8930277777777778
+acrobot,Acrobot-v1 (original reward),mse_noclip,mse_noclip,3,10000,-500.0,-500.0,-500.0,-100.0,,0.893361111111111
+lunarlander,LunarLander-v3 (original reward),best,best,3,100000,-61.73444277735355,-14.006373078854326,100.33643395799058,200.0,29000,2.4390277777777776
+lunarlander,LunarLander-v3 (original reward),dqn,dqn,3,100000,22.51320526807895,165.82965949327703,229.89054967991234,200.0,90000,0.31452777777777774
+lunarlander,LunarLander-v3 (original reward),margin_noclip,margin_noclip,3,100000,-36.82123673794267,71.45917198457657,174.54803010326853,200.0,46000,2.2744722222222222
+lunarlander,LunarLander-v3 (original reward),mse_clip,mse_clip,3,100000,-129.81223418717124,-76.76814840039526,203.60972750222442,200.0,100000,2.297472222222222
+lunarlander,LunarLander-v3 (original reward),mse_noclip,mse_noclip,3,100000,-187.40828809194605,-86.66298860114263,-64.28372249756208,200.0,,2.343555555555555
+acrobot,Acrobot-v1 (original reward),margin_noclip,margin_noclip,4,10000,-445.62300000000005,-228.355,-153.1,-100.0,,0.9614444444444444
+acrobot,Acrobot-v1 (original reward),mse_clip,mse_clip,4,10000,-499.99,-500.0,-500.0,-100.0,,0.9971944444444445
+acrobot,Acrobot-v1 (original reward),mse_noclip,mse_noclip,4,10000,-499.99,-500.0,-500.0,-100.0,,1.0026388888888889
+lunarlander,LunarLander-v3 (original reward),best,best,4,100000,15.375553406822894,51.09641171717483,237.70763756832858,200.0,44000,2.330416666666667
+lunarlander,LunarLander-v3 (original reward),dqn,dqn,4,100000,57.69899750090086,119.31894403618188,140.2440848840813,200.0,49000,0.29630555555555554
+lunarlander,LunarLander-v3 (original reward),margin_noclip,margin_noclip,4,100000,15.630713244707358,52.37221090659716,237.5601625008704,200.0,44000,2.1988333333333334
+lunarlander,LunarLander-v3 (original reward),mse_clip,mse_clip,4,100000,-204.47725936399186,-156.87921004594492,-135.20903664155264,200.0,,2.2285
+lunarlander,LunarLander-v3 (original reward),mse_noclip,mse_noclip,4,100000,-239.41725287454616,-367.5037014897105,-489.0930015895645,200.0,,2.15775
+acrobot,Acrobot-v1 (original reward),margin_noclip,margin_noclip,5,10000,-319.607,-85.595,-92.8,-100.0,6100,0.7649444444444445
+acrobot,Acrobot-v1 (original reward),mse_clip,mse_clip,5,10000,-500.0,-500.0,-500.0,-100.0,,0.967
+acrobot,Acrobot-v1 (original reward),mse_noclip,mse_noclip,5,10000,-500.0,-500.0,-500.0,-100.0,,0.9703055555555555
+lunarlander,LunarLander-v3 (original reward),best,best,5,100000,2.8128567133962066,123.16181111112516,131.76407509004792,200.0,22000,2.4120833333333334
+lunarlander,LunarLander-v3 (original reward),dqn,dqn,5,100000,105.87627493025587,190.66686994510988,245.72732268440313,200.0,31000,0.3005833333333333
+lunarlander,LunarLander-v3 (original reward),margin_noclip,margin_noclip,5,100000,-31.335805679911076,88.16378528711844,-162.65917802658896,200.0,46000,2.1955833333333334
+lunarlander,LunarLander-v3 (original reward),mse_clip,mse_clip,5,100000,-65.03774576401071,-100.39412717212656,-189.45505917131536,200.0,37000,2.3465
+lunarlander,LunarLander-v3 (original reward),mse_noclip,mse_noclip,5,100000,-213.7553662261175,-72.68821768935636,-71.38909695256943,200.0,,2.2425555555555556
+acrobot,Acrobot-v1 (original reward),margin_noclip,margin_noclip,6,10000,-304.62600000000003,-90.5,-99.3,-100.0,6600,0.7003055555555555
+acrobot,Acrobot-v1 (original reward),mse_clip,mse_clip,6,10000,-499.86199999999997,-500.0,-500.0,-100.0,,0.9589722222222222
+acrobot,Acrobot-v1 (original reward),mse_noclip,mse_noclip,6,10000,-499.86199999999997,-500.0,-500.0,-100.0,,0.9621111111111111
+lunarlander,LunarLander-v3 (original reward),best,best,6,100000,-23.595882254070865,63.73725093958596,100.11788620067755,200.0,14000,2.392722222222222
+lunarlander,LunarLander-v3 (original reward),dqn,dqn,6,100000,47.78072761161096,88.42363000557326,97.78934198325706,200.0,45000,0.30613888888888885
+lunarlander,LunarLander-v3 (original reward),margin_noclip,margin_noclip,6,100000,37.505188583251716,92.34842287919665,160.99443424729824,200.0,14000,2.2475
+lunarlander,LunarLander-v3 (original reward),mse_clip,mse_clip,6,100000,-134.21436735625602,14.705125134115931,-137.66045644912322,200.0,90000,2.3057777777777777
+lunarlander,LunarLander-v3 (original reward),mse_noclip,mse_noclip,6,100000,-175.5528771958296,-27.332209824541813,95.24859863613558,200.0,89000,2.2753055555555557
+acrobot,Acrobot-v1 (original reward),margin_noclip,margin_noclip,7,10000,-353.67299999999994,-91.94,-74.9,-100.0,7600,0.7621666666666668
+acrobot,Acrobot-v1 (original reward),mse_clip,mse_clip,7,10000,-484.63,-500.0,-500.0,-100.0,,0.9625833333333333
+acrobot,Acrobot-v1 (original reward),mse_noclip,mse_noclip,7,10000,-484.63,-500.0,-500.0,-100.0,,0.9650555555555556
+lunarlander,LunarLander-v3 (original reward),best,best,7,100000,-44.73415763647083,81.72355209503334,18.21347836724744,200.0,49000,2.3656944444444443
+lunarlander,LunarLander-v3 (original reward),dqn,dqn,7,100000,86.13533471512186,195.22690112710077,188.07044290620505,200.0,56000,0.30291666666666667
+lunarlander,LunarLander-v3 (original reward),margin_noclip,margin_noclip,7,100000,-37.298252932741995,38.46342366905935,122.57903300986356,200.0,80000,2.368
+lunarlander,LunarLander-v3 (original reward),mse_clip,mse_clip,7,100000,-18.914657969276497,84.82054040794263,157.77963049563067,200.0,37000,2.3535555555555554
+lunarlander,LunarLander-v3 (original reward),mse_noclip,mse_noclip,7,100000,-13.559989146559296,66.56612229300723,83.51679115051748,200.0,37000,2.2346388888888886
+acrobot,Acrobot-v1 (original reward),margin_noclip,margin_noclip,8,10000,-238.688,-86.075,-87.0,-100.0,4500,0.5222222222222223
+acrobot,Acrobot-v1 (original reward),mse_clip,mse_clip,8,10000,-500.0,-500.0,-500.0,-100.0,,0.9537777777777777
+acrobot,Acrobot-v1 (original reward),mse_noclip,mse_noclip,8,10000,-500.0,-500.0,-500.0,-100.0,,0.9485833333333333
+lunarlander,LunarLander-v3 (original reward),best,best,8,100000,18.186839362498244,57.5667591326725,252.6408849334327,200.0,20000,2.4117222222222225
+lunarlander,LunarLander-v3 (original reward),dqn,dqn,8,100000,118.79445723914063,195.2268020330827,212.38890622246467,200.0,20000,0.3079444444444444
+lunarlander,LunarLander-v3 (original reward),margin_noclip,margin_noclip,8,100000,49.42090375294375,124.14966036132095,-12.442832160273355,200.0,20000,2.276388888888889
+lunarlander,LunarLander-v3 (original reward),mse_clip,mse_clip,8,100000,-282.78986043201445,-227.61471047782834,111.2659403063504,200.0,,2.3231111111111113
+lunarlander,LunarLander-v3 (original reward),mse_noclip,mse_noclip,8,100000,-780.1116854051241,-700.9040845251651,-891.7351366324843,200.0,,1.740111111111111
+acrobot,Acrobot-v1 (original reward),margin_noclip,margin_noclip,9,10000,-223.90599999999998,-92.825,-91.6,-100.0,3000,0.5554722222222223
+acrobot,Acrobot-v1 (original reward),mse_clip,mse_clip,9,10000,-500.0,-500.0,-500.0,-100.0,,0.9684444444444444
+acrobot,Acrobot-v1 (original reward),mse_noclip,mse_noclip,9,10000,-500.0,-500.0,-500.0,-100.0,,0.9684722222222222
+lunarlander,LunarLander-v3 (original reward),best,best,9,100000,-103.92655708574586,53.943741878067634,138.31894186632724,200.0,94000,2.4543611111111114
+lunarlander,LunarLander-v3 (original reward),dqn,dqn,9,100000,70.91562158097665,170.92747907661854,171.6828880092242,200.0,52000,0.3061666666666667
+lunarlander,LunarLander-v3 (original reward),margin_noclip,margin_noclip,9,100000,-98.45132188986575,-238.35542513694907,-23.41389983769376,200.0,53000,2.2296388888888887
+lunarlander,LunarLander-v3 (original reward),mse_clip,mse_clip,9,100000,-140.90248673016274,15.19971587063311,91.3038485893518,200.0,84000,2.23575
+lunarlander,LunarLander-v3 (original reward),mse_noclip,mse_noclip,9,100000,-343.7053032480066,-680.8964932560854,-891.7351366324843,200.0,,2.100861111111111
+lunarlander,LunarLander-v3 (original reward),icr_rl,ICR-RL,0,100000,-657.8292,-672.7094,-672.7094,200,,4.914
+lunarlander,LunarLander-v3 (original reward),icr_rl,ICR-RL,1,100000,-431.7252,-430.3969,-430.3969,200,,5.322
+lunarlander,LunarLander-v3 (original reward),icr_rl,ICR-RL,2,100000,-771.3722,-776.6295,-776.6295,200,,4.747
+lunarlander,LunarLander-v3 (original reward),icr_rl,ICR-RL,3,100000,-306.0648,-119.1504,-119.1504,200,,5.293
+lunarlander,LunarLander-v3 (original reward),icr_rl,ICR-RL,4,100000,-738.9114,-749.0371,-749.0371,200,,5.083
+lunarlander,LunarLander-v3 (original reward),icr_rl,ICR-RL,5,100000,-681.6784,-685.8584,-685.8584,200,,4.786
+lunarlander,LunarLander-v3 (original reward),icr_rl,ICR-RL,6,100000,-387.0483,-444.2624,-444.2624,200,,4.86
+lunarlander,LunarLander-v3 (original reward),icr_rl,ICR-RL,7,100000,-555.672,-558.2598,-558.2598,200,,4.745
+lunarlander,LunarLander-v3 (original reward),icr_rl,ICR-RL,8,100000,-457.7522,-457.3741,-457.3741,200,,4.79
+lunarlander,LunarLander-v3 (original reward),icr_rl,ICR-RL,9,100000,-505.1778,-515.6566,-515.6566,200,,4.919
+lunarlander,LunarLander-v3 (original reward),ppo,PPO,0,100000,-383.8716,-26.1208,15.5345,200,,0.025
+lunarlander,LunarLander-v3 (original reward),ppo,PPO,1,100000,-751.4683,-59.47,6.0495,200,,0.026
+lunarlander,LunarLander-v3 (original reward),ppo,PPO,2,100000,-672.7496,-142.852,-34.6717,200,,0.024
+lunarlander,LunarLander-v3 (original reward),ppo,PPO,3,100000,-471.2948,-442.0427,-301.2337,200,,0.022
+lunarlander,LunarLander-v3 (original reward),ppo,PPO,4,100000,-381.5289,-386.6077,-120.7372,200,,0.024
+lunarlander,LunarLander-v3 (original reward),ppo,PPO,5,100000,-672.8338,-149.5873,-84.739,200,,0.024
+lunarlander,LunarLander-v3 (original reward),ppo,PPO,6,100000,-429.7877,-141.1355,-148.4137,200,,0.023
+lunarlander,LunarLander-v3 (original reward),ppo,PPO,7,100000,-1176.19,-267.0275,-262.2083,200,,0.025
+lunarlander,LunarLander-v3 (original reward),ppo,PPO,8,100000,-518.8726,-241.7977,-159.3364,200,,0.023
+lunarlander,LunarLander-v3 (original reward),ppo,PPO,9,100000,-812.3918,-46.2123,64.1261,200,,0.025
+lunarlander,LunarLander-v3 (original reward),trpo,TRPO,0,100000,-286.1704,-26.2531,-10.4413,200,,0.016
+lunarlander,LunarLander-v3 (original reward),trpo,TRPO,1,100000,-175.4505,-209.2662,-333.4665,200,,0.015
+lunarlander,LunarLander-v3 (original reward),trpo,TRPO,2,100000,-155.3011,-134.5464,-89.9228,200,,0.019
+lunarlander,LunarLander-v3 (original reward),trpo,TRPO,3,100000,-107.6652,-65.8626,-62.4765,200,,0.018
+lunarlander,LunarLander-v3 (original reward),trpo,TRPO,4,100000,-140.4277,-70.8419,-213.2448,200,,0.016
+lunarlander,LunarLander-v3 (original reward),trpo,TRPO,5,100000,-210.9195,-144.3317,-82.447,200,,0.021
+lunarlander,LunarLander-v3 (original reward),trpo,TRPO,6,100000,-214.4941,-143.1665,-349.5084,200,,0.021
+lunarlander,LunarLander-v3 (original reward),trpo,TRPO,7,100000,-99.9863,-149.8216,-195.1774,200,,0.017
+lunarlander,LunarLander-v3 (original reward),trpo,TRPO,8,100000,-265.8517,-262.9355,-366.1386,200,,0.019
+lunarlander,LunarLander-v3 (original reward),trpo,TRPO,9,100000,-202.0197,-221.4122,-202.9766,200,,0.019
+icr_mountaincar,MountainCar-v0 (ICR-RL shaped reward),adaptive,PHI-DQN (adaptive),0,50000,-128.43,-143.67,-149.8,-110.0,6000,0.894
+icr_mountaincar,MountainCar-v0 (ICR-RL shaped reward),adaptive,PHI-DQN (adaptive),1,50000,-123.339,-122.06,-114.7,-110.0,9000,1.64
+icr_mountaincar,MountainCar-v0 (ICR-RL shaped reward),adaptive,PHI-DQN (adaptive),2,50000,-131.958,-135.12,-137.0,-110.0,7500,1.815
+icr_mountaincar,MountainCar-v0 (ICR-RL shaped reward),adaptive,PHI-DQN (adaptive),3,50000,-121.161,-125.16,-133.8,-110.0,10500,1.827
+icr_mountaincar,MountainCar-v0 (ICR-RL shaped reward),adaptive,PHI-DQN (adaptive),4,50000,-124.195,-133.185,-141.1,-110.0,14500,1.753
+icr_mountaincar,MountainCar-v0 (ICR-RL shaped reward),adaptive,PHI-DQN (adaptive),5,50000,-142.125,-141.96,-143.3,-110.0,8500,0.786
+icr_mountaincar,MountainCar-v0 (ICR-RL shaped reward),adaptive,PHI-DQN (adaptive),6,50000,-128.894,-133.17,-135.2,-110.0,13000,1.63
+icr_mountaincar,MountainCar-v0 (ICR-RL shaped reward),adaptive,PHI-DQN (adaptive),7,50000,-152.727,-141.355,-135.7,-110.0,11500,0.713
+icr_mountaincar,MountainCar-v0 (ICR-RL shaped reward),adaptive,PHI-DQN (adaptive),8,50000,-145.317,-141.145,-140.8,-110.0,6000,0.748
+icr_mountaincar,MountainCar-v0 (ICR-RL shaped reward),adaptive,PHI-DQN (adaptive),9,50000,-139.597,-137.78,-140.3,-110.0,9000,1.151
+icr_acrobot,Acrobot-v1 (ICR-RL shaped reward),adaptive,PHI-DQN (adaptive),0,10000,-119.486,-101.655,-81.8,-100.0,600,0.183
+icr_acrobot,Acrobot-v1 (ICR-RL shaped reward),adaptive,PHI-DQN (adaptive),1,10000,-145.488,-150.03,-127.5,-100.0,600,0.359
+icr_acrobot,Acrobot-v1 (ICR-RL shaped reward),adaptive,PHI-DQN (adaptive),2,10000,-123.358,-94.98,-77.0,-100.0,600,0.386
+icr_acrobot,Acrobot-v1 (ICR-RL shaped reward),adaptive,PHI-DQN (adaptive),3,10000,-145.247,-117.97,-103.2,-100.0,1800,0.311
+icr_acrobot,Acrobot-v1 (ICR-RL shaped reward),adaptive,PHI-DQN (adaptive),4,10000,-141.423,-99.995,-80.5,-100.0,600,0.384
+icr_acrobot,Acrobot-v1 (ICR-RL shaped reward),adaptive,PHI-DQN (adaptive),5,10000,-143.126,-108.865,-84.6,-100.0,1600,0.302
+icr_acrobot,Acrobot-v1 (ICR-RL shaped reward),adaptive,PHI-DQN (adaptive),6,10000,-123.481,-96.925,-92.8,-100.0,600,0.202
+icr_acrobot,Acrobot-v1 (ICR-RL shaped reward),adaptive,PHI-DQN (adaptive),7,10000,-127.657,-99.275,-83.1,-100.0,800,0.541
+icr_acrobot,Acrobot-v1 (ICR-RL shaped reward),adaptive,PHI-DQN (adaptive),8,10000,-142.035,-138.15,-95.4,-100.0,600,0.907
+icr_acrobot,Acrobot-v1 (ICR-RL shaped reward),adaptive,PHI-DQN (adaptive),9,10000,-149.494,-119.26,-87.3,-100.0,4300,0.398

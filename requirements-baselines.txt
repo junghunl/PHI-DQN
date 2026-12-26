@@ -1,0 +1,8 @@
+numpy
+PyYAML
+gymnasium[box2d]
+torch
+stable-baselines3
+sb3-contrib
+matplotlib
+tabpfn>=2,<3

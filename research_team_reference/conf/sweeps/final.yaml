@@ -1,0 +1,15 @@
+# Paper experiments: seeds 0-9, seed-major.
+# Main comparison and adaptive guidance: all five reward/environment settings.
+# Transfer ablation: margin/MSE (weight 0.1), with/without clipping, all five settings.
+# Cold-start comparison: original-reward Acrobot.
+name: final
+seeds: 0-9
+envs: [conf/envs/icr_cartpole.yaml, conf/envs/icr_mountaincar.yaml, conf/envs/icr_acrobot.yaml, conf/envs/acrobot.yaml, conf/envs/lunarlander.yaml]
+variants:
+  best:          {files: []}
+  dqn:           {files: [conf/dqn.yaml]}
+  adaptive:      {set: {gate.name: adaptive}}
+  margin_noclip: {set: {label.clip: false}}
+  mse_clip:      {set: {paths: [{name: mse, weight: 0.1}]}}
+  mse_noclip:    {set: {paths: [{name: mse, weight: 0.1}], label.clip: false}}
+  cold:          {envs: [acrobot], set: {label.warm_start: false}}
