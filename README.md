@@ -1,4 +1,4 @@
-# PHI-DQN — CS377 Team 2
+# PHI-DQN: Progressive-Horizon In-Context Fitted Q-Iteration for Deep Q-Network
 
 Junghun Lee, Minseo Kim, Yujeong Han
 
